@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+pydantic
+sqlalchemy
+psycopg2-binary
+alembic
+redis
+celery
+python-binance
+pandas
+numpy
+ta
+websockets
+python-dotenv
